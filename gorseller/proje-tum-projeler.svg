@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" width="400" height="190" role="img" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif"><title>Tüm projelerim</title><rect x="1" y="1" width="398" height="188" rx="10" fill="#04050A" stroke="#0245CA" stroke-width="2"/>
+<text x="22" y="40" font-size="21" font-weight="700" fill="#D3F51D">Tüm projelerim</text>
+<text x="378" y="39" font-size="13" font-weight="600" text-anchor="end" fill="#EEF1FB">GitHub</text>
+<g font-size="15.5" fill="#EEF1FB"><text x="22" y="74">15 herkese açık repo.</text><text x="22" y="96">C# alıştırmalarından Android uygulamalarına.</text></g>
+<path d="M22 118H378" stroke="#0245CA" stroke-width="2"/>
+<g font-size="14.5" fill="#EEF1FB" fill-opacity=".85"><text x="22" y="143">Hepsini görmek için tıkla.</text><text x="22" y="164"></text></g></svg>

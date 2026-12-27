@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 260" width="840" height="260" role="img" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif"><title>Adem Çabuk, Yazılım Mühendisliği öğrencisi</title>
+<style>
+@keyframes kay{to{transform:translateX(840px)}}
+@keyframes yaz{0%{clip-path:inset(0 100% 0 0);opacity:1}9%,22%{clip-path:inset(0 0 0 0);opacity:1}25%,100%{clip-path:inset(0 0 0 0);opacity:0}}
+.d1{animation:kay 22s linear infinite}.d2{animation:kay 15s linear infinite}
+.s{opacity:0;animation:yaz 16s steps(40) infinite both}
+@media (prefers-reduced-motion:reduce){.d1,.d2,.s{animation:none}.s0{opacity:1}}
+</style>
+<defs><linearGradient id="g" x2="1" y2="1"><stop offset=".15" stop-color="#04050A"/><stop offset="1" stop-color="#0245CA"/></linearGradient><clipPath id="k"><rect width="840" height="260" rx="10"/></clipPath></defs>
+<g clip-path="url(#k)"><rect width="840" height="260" fill="url(#g)"/>
+<path class="d1" d="M-840 218q105 -34 210 0t210 0q105 -34 210 0t210 0q105 -34 210 0t210 0q105 -34 210 0t210 0q105 -34 210 0t210 0q105 -34 210 0t210 0V260H-840Z" fill="#D3F51D"/>
+<path class="d2" d="M-840 232q105 -26 210 0t210 0q105 -26 210 0t210 0q105 -26 210 0t210 0q105 -26 210 0t210 0q105 -26 210 0t210 0q105 -26 210 0t210 0V260H-840Z" fill="#04050A"/>
+<g text-anchor="middle"><text x="420" y="88" font-size="58" font-weight="800" fill="#EEF1FB">Adem Çabuk</text>
+<text x="420" y="124" font-size="20" font-weight="600" fill="#D3F51D">Yazılım Mühendisliği Öğrencisi | Backend</text>
+<text class="s s0" style="animation-delay:0s" x="420" y="164" font-size="19" fill="#EEF1FB">C# ve SQL Server ile çalışıyorum</text>
+<text class="s s1" style="animation-delay:4s" x="420" y="164" font-size="19" fill="#EEF1FB">Katmanlı mimari öğreniyorum, sırada Web API var</text>
+<text class="s s2" style="animation-delay:8s" x="420" y="164" font-size="19" fill="#EEF1FB">Fusion 360 ile 3D tasarım dersi veriyorum</text>
+<text class="s s3" style="animation-delay:12s" x="420" y="164" font-size="19" fill="#EEF1FB">Aybars su altı roket takımının kaptanıyım</text></g></g></svg>
